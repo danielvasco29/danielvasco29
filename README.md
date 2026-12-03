@@ -1,8 +1,6 @@
 ## Olá, eu sou o Daniel 👋
 
-Desenvolvedor. Hoje estou criando o **Dog Blasters: Patrulha do Bairro**, um jogo de ação 3D com cães heróis contra robôs, feito em Godot, a caminho da Steam.
 
-<img src="dogblasters.png" width="480" alt="Dog Blasters: Patrulha do Bairro"/>
 
 ### Com o que eu trabalho
 
