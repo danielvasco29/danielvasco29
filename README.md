@@ -11,6 +11,7 @@ O que mais gosto de fazer é transformar os logs que a organização já tem em 
 | [ad-auth-inventory](https://github.com/danielvasco29/ad-auth-inventory) | Descobre quem ainda usa NTLM e bind LDAP inseguro antes de endurecer o domínio | Python · API do Graylog · eventos 4624/2889 |
 | [entra-incident-response](https://github.com/danielvasco29/entra-incident-response) | Contém conta comprometida no Entra ID com evidência registrada em cada etapa | PowerShell · Microsoft Graph |
 | [graylog-cluster-lab](https://github.com/danielvasco29/graylog-cluster-lab) | Graylog em alta disponibilidade como código, com ensaios de falha e de restauração | Docker Compose · MongoDB · OpenSearch · nginx |
+| [azure-vm-monitoring-iac](https://github.com/danielvasco29/azure-vm-monitoring-iac) | Monitoramento de VM no Azure reproduzível: coleta, alertas e consultas prontas | Bicep · Azure Monitor · Log Analytics · KQL |
 
 ## Certificações
 
